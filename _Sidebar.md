@@ -4,4 +4,4 @@
 
 **Other Related Stuff**
 
-* [Food](www.foodnetwork.com)
+* [Food](http://www.foodnetwork.com)

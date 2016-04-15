@@ -1,6 +1,6 @@
 **Wiki**
 
-* [Home](https://github.com/jong91/wiki)
+* [Home](https://github.com/jong91/practice/wiki)
 
 **Other Related Stuff**
 
